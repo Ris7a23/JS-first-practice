@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    margin: auto;
+    max-width: 1300px;
+    padding: 100px 20px;
+}
+
+
+.cards{
+    display: flex;
+    gap: 20px;
+   
+}
+
+.cards .card{
+    flex-basis:24%;
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    height: 550px;
+    padding: 20px 10px;
+    background-color: rgb(255, 255, 0);
+
+}
+
+img{
+    width:100%;
+    height:180px;
+    object-fit: cover;
+}
+.card.bck-green{
+    background-color: green;
+}
